@@ -9,7 +9,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="manifest" href="./manifest.json">
-
     <style>
         :root {
             --accent: #D4AF37; 
@@ -256,7 +255,8 @@
                         <h1>Harry Potter ve Felsefe Taşı</h1>
                         <p data-i18n="hero_desc">11. yaş gününde sıradan bir çocuk olmadığını öğrenen Harry Potter, Hogwarts Büyücülük Okulu'na adım atar.</p>
                         <div class="hero-buttons">
-                            <button class="btn-watch" onclick="app.playVideo('hp1_video.mp4', 'Harry Potter ve Felsefe Taşı', 1)"><i class="fa-solid fa-play"></i> <span data-i18n="btn_watch">Hemen İzle</span></button>
+<button class="btn-watch" onclick="app.playVideo('https://drive.google.com/uc?export=download&id=1yWUsrslG5oGMHHaWD6bp5Z357EY-pJCH', 'Harry Potter ve Felsefe Taşı', 1)"><i class="fa-solid fa-play"></i> <span data-i18n="btn_watch">Hemen İzle</span></button>
+
                         </div>
                     </div>
                 </div>
@@ -373,8 +373,10 @@
             }
         };
 
-        const hpMovies = [
-            { id: 1, title: "Harry Potter ve Felsefe Taşı", img: "hp1.png", video: "hp1_video.mp4", playable: true },
+const hpMovies = [
+    { id: 1, title: "Harry Potter ve Felsefe Taşı", img: "hp1.png", video: "https://drive.google.com/uc?export=download&id=1yWUsrslG5oGMHHaWD6bp5Z357EY-pJCH", playable: true },
+
+
             { id: 2, title: "Harry Potter ve Sırlar Odası", img: "hp2.png", video: "hp2_video.mp4", playable: true },
             { id: 3, title: "Harry Potter ve Azkaban Tutsağı", img: "hp3.png", video: "hp3_video.mp4", playable: true },
             { id: 4, title: "Harry Potter ve Ateş Kadehi", img: "hp4.png", video: "", playable: false },
