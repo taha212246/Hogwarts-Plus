@@ -1,4 +1,4 @@
-const CACHE_NAME = "hogwarts-plus-v2";
+const CACHE_NAME = "hogwarts-plus-v3";
 const CORE_ASSETS = [
   "./",
   "./index.html",
